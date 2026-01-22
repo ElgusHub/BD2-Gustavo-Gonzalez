@@ -1,0 +1,5 @@
+Salario: menos de 100 Bajo, Entre 100 y 200 Medio y mayor que 200 Alto
+ 
+Si es Técnico y Gana mas de X => Senior Tiempo Completo
+Si es Controller y Gana mas de X => Contratado Experimentado
+Si es Tecnico y gana menos de X => Contratado Junior
